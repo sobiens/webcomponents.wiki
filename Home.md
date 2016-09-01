@@ -1,5 +1,5 @@
 Welcome to the webcomponents wiki!
-<script async src="//pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"></script>
+`<script async src="//pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"></script>
 <!-- webcomponents.sobiens.com1 -->
 <ins class="adsbygoogle"
      style="display:block"
@@ -22,3 +22,4 @@ Welcome to the webcomponents wiki!
         ga('send', 'pageview');
 
 </script>
+`
