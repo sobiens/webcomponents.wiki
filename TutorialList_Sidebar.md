@@ -1,7 +1,17 @@
 * Data Grid
-+ Test1
-+ Test2
-* Metro Style Grid
-+ Test 1
-* Carousel
-+ Test 1
++ Getting Started
++ Sorting
++ Filtering
++ Paging
++ Editing
++ Grouping
++ Custom Data Binding
++ MVC Sample
++ Aggregates
++ Selection
++ Cell Template
++ Nested Grids
++ Master-Details
++ Themes
+* Metro Style Grid (Still being implemented)
+* Carousel (Still being implemented)
