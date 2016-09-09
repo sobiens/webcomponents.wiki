@@ -1,6 +1,6 @@
 * Data Grid
-+ Getting Started
-+ Sorting
+ + Getting Started
+ + Sorting
 + Filtering
 + Paging
 + Editing
