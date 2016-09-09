@@ -1,25 +1,3 @@
-Welcome to the webcomponents wiki!
-`<script async src="//pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"></script>
-<!-- webcomponents.sobiens.com1 -->
-<ins class="adsbygoogle"
-     style="display:block"
-     data-ad-client="ca-pub-4194616049725980"
-     data-ad-slot="4679367279"
-     data-ad-format="auto"></ins>
-<script>
-    (adsbygoogle = window.adsbygoogle || []).push({});
-</script>
+Welcome to the webcomponents!
 
-    <script>
-        (function (i, s, o, g, r, a, m) {
-            i['GoogleAnalyticsObject'] = r; i[r] = i[r] || function () {
-                (i[r].q = i[r].q || []).push(arguments)
-            }, i[r].l = 1 * new Date(); a = s.createElement(o),
-            m = s.getElementsByTagName(o)[0]; a.async = 1; a.src = g; m.parentNode.insertBefore(a, m)
-        })(window, document, 'script', 'https://www.google-analytics.com/analytics.js', 'ga');
-
-        ga('create', 'UA-20800451-2', 'auto');
-        ga('send', 'pageview');
-
-</script>
-`
+![Soby WebGrid](http://webcomponents.sobiens.com/Images/Tutorials/Soby_WebGrid_Aggregates.png)
